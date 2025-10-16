@@ -1,0 +1,2 @@
+# ArogyaLink-flutter-flask-app
+A healthcare management app built with Flutter frontend and Flask backend.
